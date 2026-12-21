@@ -22,6 +22,7 @@ Sentence case. Plain short sentences. No em dashes.
 - Database changes: add the next numbered file in `supabase/migrations/`. It applies on start, or with `npm run migrate`.
 - Checks: `npm run lint`, `npx tsc --noEmit`, and pure libraries with `node src/lib/<name>.test.ts`.
 - `scripts/e2e-sandbox.mjs` runs a throwaway user through every page.
+
 ## Git workflow (`main` is protected)
 - `main` requires a pull request. **Never commit or push directly to `main`**, and never force-push.
 - **Start:** `git status` and `git fetch origin`. If there are uncommitted changes you didn't make, stop and ask. On `main`, create a branch from latest main: `git switch -c <type>/<short-task-name> origin/main` (`feat/`, `fix/`, `docs/`, `chore/`).
